@@ -1,5 +1,5 @@
 # Nicolas Parys
-
+<img src="photo.jpg" alt="Photo de Nicolas Parys" width="150" style="border-radius: 50%;">
 **💻 Technicien informatique · 🐍 Python & 📊 Data (en formation)**
 
 📍 Genappe, Belgique · ✉️ [parysnicolaspro@gmail.com](mailto:parysnicolaspro@gmail.com) · 🐙 [GitHub](https://github.com/nicolas-parys) · 🔗 [LinkedIn](https://www.linkedin.com/in/nicolas-parys-20a54a361/)
