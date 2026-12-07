@@ -54,7 +54,7 @@ Pour moi, le relationnel est la clé, autant dans la vente informatique que dans
 
 ## 💼 Expérience
 
-🛒 **Vendeur** — Jobs dans la vente · *[DATES]*
+🛒 **Vendeur** — Jobs dans la vente ·
 
 🏬 **Conseiller de vente informatique, gaming, multimédia et gestion de stock** — Fnac Belgium, Ottignies-Louvain-la-Neuve · *mai 2022 – janvier 2023 (9 mois, temps plein)*
 - Conseil et vente de matériel informatique, gaming, multimédia et licences logicielles, en français et en anglais
