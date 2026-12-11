@@ -24,7 +24,7 @@ Pour moi, le relationnel est la clé, autant dans la vente informatique que dans
 - 🐍 **Python 3** : variables, expressions et instructions, conditions (if / elif / else), boucles (for, while), fonctions, chaînes de caractères, listes, lecture de fichiers
 - 📊 **Data (en formation)** : NumPy, Pandas, Matplotlib
 - 🤖 **Intelligence artificielle** : fondements de l'IA moderne, du traitement du langage naturel (NLP) à l'IA générative, rédaction de prompts efficaces, usage de l'IA pour la productivité, la créativité et la communication, limites éthiques et usage responsable
-- 🧰 **Outils** : suite Microsoft Office (Word, Excel, PowerPoint, Outlook), Google Docs, GitHub, Markdown, Claude, ChatGPT, Gemini
+- 🧰 **Outils** : suite Microsoft Office (Word, Excel, PowerPoint, Outlook), Google Docs, GitHub, Markdown, Claude, ChatGPT, Gemini, logiciel de versionning (Git, GitLab)
 - 🤝 **Relationnel** : contact client en français et en anglais, conseil et explication détaillée de produits techniques, gestion du stress en période de forte affluence, formation à la vente de produits et de licences, participation aux réunions d'équipe
 
 ---
